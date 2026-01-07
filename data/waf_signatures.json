@@ -1,0 +1,51 @@
+{
+    "Cloudflare": [
+        "cf-ray",
+        "__cfduid",
+        "cf-cache-status",
+        "cloudflare"
+    ],
+    "Akamai": [
+        "akamai-gtm",
+        "akamai-x-cache"
+    ],
+    "Sucuri": [
+        "x-sucuri-id",
+        "x-sucuri-cache",
+        "sucuri"
+    ],
+    "ModSecurity": [
+        "mod_security",
+        "NOYB"
+    ],
+    "AWS WAF": [
+        "x-amz-cf-id",
+        "awselb/2.0",
+        "aws-waf"
+    ],
+    "Imperva": [
+        "x-iinfo",
+        "incap_ses",
+        "visid_incap",
+        "imperva"
+    ],
+    "F5 BIG-IP": [
+        "f5-viper",
+        "x-wa-info"
+    ],
+    "Barracuda": [
+        "barra_counter_sd",
+        "x-barracuda-id"
+    ],
+    "BitNinja": [
+        "bitninja"
+    ],
+    "FortiWeb": [
+        "fortiwafcid",
+        "fortiweb"
+    ],
+    "Radware": [
+        "x-rdwr",
+        "rdwr"
+    ]
+}

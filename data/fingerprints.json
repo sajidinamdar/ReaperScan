@@ -1,0 +1,33 @@
+{
+    "CMS": {
+        "WordPress": "/wp-content/|/wp-includes/",
+        "Joomla": "Joomla!",
+        "Drupal": "Drupal",
+        "Ghost": "ghost-bg",
+        "Shopify": "shopify",
+        "Magento": "magento"
+    },
+    "Framework": {
+        "Next.js": "/_next/",
+        "React": "data-reactroot|react-dom",
+        "Vue.js": "v-cloak|vue\\.js",
+        "Django": "csrftoken",
+        "Laravel": "XSRF-TOKEN|laravel_session",
+        "Express": "X-Powered-By: Express",
+        "Bootstrap": "bootstrap",
+        "Tailwind": "tailwind"
+    },
+    "Backend": {
+        "PHP": "\\.php",
+        "Python": "Python",
+        "Node.js": "Node\\.js",
+        "ASP.NET": "ASP\\.NET|__VIEWSTATE"
+    },
+    "Server": {
+        "Nginx": "nginx",
+        "Apache": "Apache",
+        "Cloudflare": "cloudflare",
+        "LiteSpeed": "LiteSpeed",
+        "Vercel": "vercel"
+    }
+}
