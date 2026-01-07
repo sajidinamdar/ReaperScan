@@ -58,5 +58,7 @@ python reaperscan.py
 **Created by Sajid Inamdar.**
 This tool is for educational and authorized security testing purposes only. Usage of ReaperScan for attacking targets without prior mutual consent is strictly prohibited and illegal. The developer is not responsible for any misuse.
 
+**Note:** No automated security tool is 100% accurate. Results may include false positives or false negatives. Manual verification of all findings is highly recommended.
+
 ---
 **☣ STATUS: [REAPING_MODE_ACTIVE] ☣**
